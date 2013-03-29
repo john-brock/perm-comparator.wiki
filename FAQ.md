@@ -8,3 +8,6 @@ To resolve this issue, there are a few options below. The options range from the
 2. [WARNING: the following method does NOT currently work since the IP address from Heroku is dynamic and changes frequently - I am trying to find a solution] 
 Easier but less secure: Add the IP address of PermComparator's web host to your allowed IP range. Find the IP address of PermComparator by looking at your login history in Salesforce (Setup | Manage Users | Login History) and find the row with the failed login from PermComparator (status of "Restricted IP"). Copy the Source IP from that row and add it to your allowed range on your profile (Setup | Manage Users | Profiles | <your></your> | Login IP Ranges).
 3. Easiest but least secure: Remove all IP addresses from the Login IP Ranges to allow logins from any IP. (This is NOT suggested, but could be a temporary solution if you re-enable ip ranges after making your comparisons)
+
+Note: thanks to **@hachelopez** for finding a bug in PermComparator related to this authentication error!
+Credit for above information: **@ryanbrainard** and https://github.com/ryanbrainard/forceworkbench/blob/master/index.wiki
