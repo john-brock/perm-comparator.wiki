@@ -10,6 +10,10 @@
 * Force.com REST API
 
 ## Updates
+### v0.2.1 (3/29)
+1. Enabled login access via production or sandbox
+2. Error message improvements when authentication fails
+
 ### v0.2 (2/13)
 1. Ability to compare object permissions
 2. UI fixes and updates
