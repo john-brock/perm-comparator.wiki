@@ -3,6 +3,9 @@
 2. Drag 'n drop users, profiles or permission sets
 3. Find differences and similarities between effective user and object permissions
 
+## FAQ
+https://github.com/john-brock/perm-comparator/wiki/FAQ
+
 ## Technology
 * Frontend: ExtJS4
 * Backend: Java with Play!
