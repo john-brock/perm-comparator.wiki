@@ -10,4 +10,4 @@ Easier but less secure: Add the IP address of PermComparator's web host to your 
 3. Easiest but least secure: Remove all IP addresses from the Login IP Ranges to allow logins from any IP. (This is NOT suggested, but could be a temporary solution if you re-enable ip ranges after making your comparisons)
 
 Note: thanks to **@hachelopez** for finding a bug in PermComparator related to this authentication error!
-Credit for above information: **@ryanbrainard** and https://github.com/ryanbrainard/forceworkbench/blob/master/index.wiki
+<br/>Credit for above information: **@ryanbrainard** and https://github.com/ryanbrainard/forceworkbench/blob/master/index.wiki
