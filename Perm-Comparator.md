@@ -13,6 +13,10 @@ https://github.com/john-brock/perm-comparator/wiki/FAQ
 * Force.com REST API
 
 ## Updates
+### v0.2.2 (10/8)
+1. Ability to compare setup entity access permisisons
+2. Increased speed of comparisons
+
 ### v0.2.1 (3/29)
 1. Enabled login access via production or sandbox
 2. Error message improvements when authentication fails
